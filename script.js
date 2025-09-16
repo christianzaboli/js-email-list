@@ -20,7 +20,7 @@ reloader.addEventListener('click', function () {
     // if per evitare casi di utente poco collaborativo
     if (userNum.value <= 0) {
         const emailLi = document.createElement('li');
-        emailLi.classList.add('text-danger', 'fw-bold');
+        emailLi.classList.add('text-warning', 'fw-bold');
         emailLi.innerHTML = 'inserisci un numero valido, maggiore di 0';
         ulContainer.append(emailLi)
     }

@@ -12,24 +12,21 @@
      
     <title>Email list</title>
 </head>
-<body>
+<body class="bg-secondary">
     <div class="container">
 
-        <header class="text-center mt-5">
+        <header class="text-center mt-5 text-white">
             <h1 class="display-1">Lista di email random</h1>
         </header>
 
         <!-- form -->
-        <div class="row">
-            <div class="input-group mt-5 col-lg-4">
-                <button class="btn  btn-primary" type="button" id="button-addon1">Reload</button>
-                <input type="number" class="form-control" placeholder="inserisci il numero di email da generare" aria-label="" aria-describedby="button-addon1" id="emailNumbers">
-            </div>
+        <div class="input-group mt-5 col-lg-4 shadow">
+            <button class="btn  btn-primary" type="button" id="button-addon1">Reload</button>
+            <input type="number" class="form-control" placeholder="inserisci il numero di email da generare" aria-label="" aria-describedby="button-addon1" id="emailNumbers">
         </div>
 
         <!-- lista di email stampate da js ajax -->
-        <ul class="list-unstyled text-center mt-5" id="emailContainer">
-            <li id="blank text-danger"></li>
+        <ul class="list-unstyled text-center mt-5 text-white" id="emailContainer">
         </ul>
         
     </div>
