@@ -3,7 +3,7 @@ const reloader = document.querySelector('button')
 const allEmails = document.querySelectorAll('li')
 
 
-
+generateEmails(ulContainer, 10)
 reloader.addEventListener('click', function () {
     while (ulContainer.hasChildNodes()) {
         ulContainer.removeChild(ulContainer.firstChild);
@@ -11,7 +11,6 @@ reloader.addEventListener('click', function () {
     generateEmails(ulContainer, 10);
 }
 )
-
 
 // funzione per generare email con numero deciso
 function generateEmails(listOutput, num) {
